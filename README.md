@@ -61,12 +61,12 @@ can select alternative tool locations. Use `-Python C:\Python\python.exe` if
 Python is not on PATH.
 
 The default `-Driver all` also builds the NVMe patch. It requires original
-ARM64 Windows `stornvme.sys` **10.0.26100.9539** and its matching INF:
+ARM64 Windows `stornvme.sys` and its matching INF in a supported version:
 
-| Input | SHA-256 |
-| --- | --- |
-| `stornvme.sys` | `10330d2cf54a03208c677713332c77e38ce5c0029d87cf7a0fd9af33e121d249` |
-| `stornvme.inf` | `8cfb0401ac12f2ce0a9a2dfe80a3eaba999997cb4e7c293ab03be62ae9e1fed1` |
+| Version | `stornvme.sys` SHA-256 | `stornvme.inf` SHA-256 |
+| --- | --- | --- |
+| 10.0.26100.9539 | `10330d2cf54a03208c677713332c77e38ce5c0029d87cf7a0fd9af33e121d249` | `8cfb0401ac12f2ce0a9a2dfe80a3eaba999997cb4e7c293ab03be62ae9e1fed1` |
+| 10.0.26100.9278 | `dd01b8ac34120dcc8ce451d7ff70cab4aeeddc9bdaaa55bc098d009891e583e6` | `fb822b46e9defc1bd196852a890ad18d1ca8c980e1370f683c89d5ab0de4fea2` |
 
 ```powershell
 .\build.ps1 -Driver all -FirmwareRoot C:\Sources\rpi5-uefi `
